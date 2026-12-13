@@ -1,0 +1,228 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Raja Miah Foundation</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header>
+    <a href="#home" class="logo">
+      <span class="logo-icon">RM</span>
+      <span>RAJA MIAH<small>FOUNDATION</small></span>
+    </a>
+
+    <button class="menu-btn" id="menuBtn">☰</button>
+
+    <nav id="navbar">
+      <a href="#home">Home</a>
+      <a href="#causes">Our Causes</a>
+      <a href="#about">About</a>
+      <a href="#apply">Apply</a>
+      <a href="#contact" class="nav-button">Contact Us</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <span class="tag">COMPASSION • DIGNITY • HOPE</span>
+      <h1>A Little Help.<br><span>A Brighter Tomorrow.</span></h1>
+      <p>
+        Raja Miah Foundation is dedicated to supporting
+        students, widows, senior citizens, madrasa students
+        and people suffering from serious illnesses.
+      </p>
+      <a href="#causes" class="main-btn">Explore Our Causes →</a>
+    </div>
+
+    <div class="hero-art">
+      <div class="hero-circle">♡</div>
+      <div class="hero-caption">
+        <strong>Hope grows</strong>
+        <p>When we help each other.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Welcome -->
+  <section class="welcome">
+    <p>WELCOME TO RAJA MIAH FOUNDATION</p>
+    <h2>Together, We Can Make a Difference.</h2>
+    <span>
+      Every person deserves care, education, respect and
+      an opportunity to live a better life.
+    </span>
+  </section>
+
+  <!-- Causes -->
+  <section class="section" id="causes">
+    <div class="section-heading">
+      <span class="tag">OUR INITIATIVES</span>
+      <h2>How We <span>Help People</span></h2>
+      <p>Our five programmes focus on people who need support.</p>
+    </div>
+
+    <div class="cause-grid">
+
+      <div class="cause-card">
+        <div class="cause-icon">🎓</div>
+        <h3>School Scholarships</h3>
+        <p>
+          Supporting deserving school students with educational
+          expenses, books, learning materials and scholarships.
+        </p>
+        <a href="#apply" class="apply-link"
+           data-program="School Scholarships">Apply for Support →</a>
+      </div>
+
+      <div class="cause-card">
+        <div class="cause-icon">🤝</div>
+        <h3>Widow Support</h3>
+        <p>
+          Providing assistance to widows facing financial
+          difficulties and household responsibilities.
+        </p>
+        <a href="#apply" class="apply-link"
+           data-program="Widow Support">Request Support →</a>
+      </div>
+
+      <div class="cause-card">
+        <div class="cause-icon">🌿</div>
+        <h3>Senior Citizens</h3>
+        <p>
+          Helping elderly people with essential needs and
+          supporting their dignity and wellbeing.
+        </p>
+        <a href="#apply" class="apply-link"
+           data-program="Senior Citizen Support">Request Support →</a>
+      </div>
+
+      <div class="cause-card">
+        <div class="cause-icon">📚</div>
+        <h3>Madrasa Students</h3>
+        <p>
+          Supporting deserving madrasa students with books,
+          educational supplies and learning necessities.
+        </p>
+        <a href="#apply" class="apply-link"
+           data-program="Madrasa Student Support">Apply for Support →</a>
+      </div>
+
+      <div class="cause-card">
+        <div class="cause-icon">💗</div>
+        <h3>Serious Illness Assistance</h3>
+        <p>
+          Helping people and families facing serious diseases
+          with need-based treatment-related assistance.
+        </p>
+        <a href="#apply" class="apply-link"
+           data-program="Serious Illness Assistance">Request Assistance →</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- About Founder -->
+  <section class="about" id="about">
+    <div class="about-art">
+      <div class="founder-circle">RMF</div>
+    </div>
+
+    <div class="about-content">
+      <span class="tag">ABOUT OUR FOUNDATION</span>
+      <h2>Driven by Kindness.<br><span>Inspired by Humanity.</span></h2>
+      <p>
+        Raja Miah Foundation was established with the vision
+        of helping vulnerable people and creating positive
+        changes in society.
+      </p>
+      <p>
+        Through education, family support, elder care and
+        health assistance, we aim to build a community where
+        nobody feels forgotten.
+      </p>
+
+      <div class="founder-info">
+        <div class="founder-initials">SB</div>
+        <div>
+          <small>FOUNDER</small>
+          <h3>Sahed Bai</h3>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Application Form -->
+  <section class="application" id="apply">
+    <div class="application-info">
+      <span class="tag">NEED SUPPORT?</span>
+      <h2>We Are Here<br>To <span>Listen.</span></h2>
+      <p>
+        If you or someone you know needs assistance,
+        please submit a request through this form.
+      </p>
+    </div>
+
+    <form id="supportForm">
+      <h3>Support Application</h3>
+
+      <label for="program">Select Programme *</label>
+      <select id="program" required>
+        <option value="">Choose a programme</option>
+        <option>School Scholarships</option>
+        <option>Widow Support</option>
+        <option>Senior Citizen Support</option>
+        <option>Madrasa Student Support</option>
+        <option>Serious Illness Assistance</option>
+      </select>
+
+      <label for="name">Full Name *</label>
+      <input type="text" id="name" placeholder="Enter your name" required>
+
+      <label for="phone">Phone Number *</label>
+      <input type="tel" id="phone" placeholder="Enter your phone number" required>
+
+      <label for="location">Address / District *</label>
+      <input type="text" id="location" placeholder="Your location" required>
+
+      <label for="message">Describe Your Situation *</label>
+      <textarea id="message" rows="4"
+        placeholder="Tell us how we can help..." required></textarea>
+
+      <button type="submit" class="main-btn">Submit Application →</button>
+
+      <p id="formMessage"></p>
+      <small class="form-note">
+        Demo form only. Your information is stored in this browser,
+        not sent to the foundation.
+      </small>
+    </form>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact" id="contact">
+    <span class="tag">GET IN TOUCH</span>
+    <h2>Let's Make a Difference Together.</h2>
+    <p>Want to volunteer, contribute or learn more about us?</p>
+    <h3>Raja Miah Foundation</h3>
+    <p>Founder: Sahed Bai</p>
+    <p>Phone: 01317425518</p>
+    <p>Email: Add official email address</p>
+    <p>Address: Add foundation address</p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <h3>RAJA MIAH FOUNDATION</h3>
+    <p>Compassion in Action. Hope for Tomorrow.</p>
+    <p>© <span id="year"></span> Raja Miah Foundation. All Rights Reserved.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
